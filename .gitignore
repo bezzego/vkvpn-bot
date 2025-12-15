@@ -1,0 +1,7 @@
+.idea/
+.venv/
+
+.env
+src/logs/*.log
+*.txt
+*.zip
